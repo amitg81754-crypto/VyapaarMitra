@@ -1,0 +1,12 @@
+GST Rules:
+- Food items like Aata (unbranded) par 0% GST hai.
+- Packaged items like Maggi, Biscuit aur Chai Patti par 12% se 18% GST lagta hai.
+- Agar annual turnover 40 Lakh rupaye se zyada ho, tabhi GST registration zaroori hai.
+
+Return Policy:
+- Kharab ya expired product 7 din ke andar bill ke saath wapas kiya ja sakta hai.
+- Open packets par koi return nahi milega.
+
+Vendor Policy:
+- Maggi aur Biscuit ke vendor ka naam "ABC Distributors" hai. Minimum order 50 packets hona chahiye.
+- Sugar aur Aata ke vendor "Kisan Wholesale" hain.

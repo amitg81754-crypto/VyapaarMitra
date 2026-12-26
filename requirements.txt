@@ -2,7 +2,7 @@ streamlit
 google-genai
 python-dotenv
 SpeechRecognition
-PyAudio
 edge-tts
 chromadb
 pandas
+tokenizers>=0.15,<1
